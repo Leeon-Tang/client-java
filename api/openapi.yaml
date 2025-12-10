@@ -156,8 +156,12 @@ components:
         - https://openapi-generator.tech
         - https://openapi-generator.tech
         executionTime: 6.027456183070403
+        input:
+          key: ""
         urls:
           get: https://openapi-generator.tech
+        timings:
+          key: ""
         has_nsfw_contents:
         - true
         - true
@@ -205,6 +209,14 @@ components:
         executionTime:
           description: model execution time
           type: number
+        input:
+          additionalProperties: true
+          description: Input parameters for the prediction
+          type: object
+        timings:
+          additionalProperties: true
+          description: Timing information for the prediction execution
+          type: object
       required:
       - id
       - status
@@ -258,8 +270,12 @@ components:
           - https://openapi-generator.tech
           - https://openapi-generator.tech
           executionTime: 6.027456183070403
+          input:
+            key: ""
           urls:
             get: https://openapi-generator.tech
+          timings:
+            key: ""
           has_nsfw_contents:
           - true
           - true

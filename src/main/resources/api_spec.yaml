@@ -202,6 +202,14 @@ components:
                   executionTime:
                     type: number
                     description: model execution time
+                  input:
+                    type: object
+                    additionalProperties: true
+                    description: Input parameters for the prediction
+                  timings:
+                    type: object
+                    additionalProperties: true
+                    description: Timing information for the prediction execution
                 required:
                   - status
                   - id
